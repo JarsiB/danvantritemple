@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Danvantri Temple</title>
+<link rel="icon" type="image/png" href="images/danvantriswami1.png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<style>
+/* Global reset */
+html, body {
+  overflow-x: hidden !important;
+  scroll-behavior: smooth;
+}
+
+/* Top Header — Temple Theme */
+.temple-navbar {
+  background: #d97706;
+  color: #fff;
+  padding: 5px 20px;
+}
+
+/* Logo Default (Desktop) */
+.nav-logo {
+  height: 150px;
+  width: 120px;
+  object-fit: contain;
+}
+
+/* Title Default */
+.navbar-title {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.navbar-title small {
+  font-size: 15px;
+  display: block;
+  margin-top: 2px;
+}
+
+/* ----------------------------------
+   📱 MOBILE DEVICES (<576px)
+---------------------------------- */
+@media (max-width: 576px) {
+  .nav-logo {
+    height: 60px;
+    width: 60px;
+  }
+
+  .temple-navbar {
+    padding: 5px 10px;
+  }
+
+  .navbar-title {
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .navbar-title strong {
+    font-size: 17px;
+  }
+
+  .navbar-title small {
+    font-size: 11px;
+  }
+}
+
+/* ----------------------------------
+   📱 TABLETS (576px–767px)
+---------------------------------- */
+@media (min-width: 576px) and (max-width: 767px) {
+  .nav-logo {
+    height: 90px;
+    width: 90px;
+  }
+
+  .navbar-title {
+    font-size: 18px;
+  }
+
+  .navbar-title small {
+    font-size: 13px;
+  }
+}
+
+/* ----------------------------------
+   🖥️ SMALL LAPTOP (768px–991px)
+---------------------------------- */
+@media (min-width: 768px) and (max-width: 991px) {
+  .nav-logo {
+    height: 120px;
+    width: 110px;
+  }
+
+  .navbar-title {
+    font-size: 20px;
+  }
+}
+
+/* ----------------------------------
+   🖥️ LARGE SCREENS (>992px)
+---------------------------------- */
+@media (min-width: 992px) {
+  .navbar-title {
+    font-size: 26px;
+  }
+
+  .navbar-title small {
+    font-size: 16px;
+  }
+}
+ :root{
+        --maroon-dark: #5a0f0f;
+        --maroon: #7a1212;
+        --gold: #ffd97a;
+        --light-bg: #f9f3f3;
+        }
+
+        body{
+        font-family: "Poppins", sans-serif;
+        background: var(--light-bg);
+        color: var(--maroon-dark);
+        }
+
+        /* ==========================
+        MAROON NAVBAR
+        =========================== */
+        .navbar-custom{
+        background: linear-gradient(to right, var(--maroon-dark), var(--maroon));
+        padding: 0.65rem 1rem;
+        box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+        
+     
+        }
+
+        /* 🔥 ALL NAV LINKS SAME SIZE AS HOME 🔥 */
+        .nav-link{
+        color: #ffffff !important;
+        font-weight: 600;
+        padding: 0.75rem 1.4rem !important;
+        font-size: 17px !important;
+        border-radius: 6px;
+        letter-spacing: 0.3px;
+        display: flex;
+        align-items: center;
+        transition: 0.25s ease;
+        
+        }
+
+        /* GOLD HOVER EFFECT */
+        .nav-link:hover{
+        color: var(--gold) !important;
+    
+        }
+
+        /* ==========================
+        DROPDOWNS
+        =========================== */
+        .dropdown-menu{
+        background: #fff1e1;
+        border: none;
+        min-width: 220px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .dropdown-item{
+        font-weight: 600;
+        padding: 0.6rem 1.1rem;
+        color: var(--maroon-dark) !important;
+        }
+
+        .dropdown-item:hover{
+        background: #f3d2b9;
+        }
+
+        /* SUBMENU RIGHT SIDE */
+        .dropdown-submenu{
+        position: relative;
+        }
+
+        .dropdown-submenu > .submenu{
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 100%;
+        min-width: 220px;
+        background: #fff1e1;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        border-radius: 6px;
+        padding: 0.25rem 0;
+        }
+
+        .dropdown-submenu:hover > .submenu{
+        display: block;
+        }
+
+        .dropdown-submenu > a::after{
+        content: "›";
+        float: right;
+        font-weight: bold;
+        color: var(--maroon-dark);
+        }
+
+        /* MOBILE SUBMENU */
+        @media (max-width: 991.98px){
+        .dropdown-submenu > .submenu{
+            position: static;
+            box-shadow: none;
+            display: none;
+        }
+        .dropdown-submenu.open-mobile > .submenu{
+            display: block;
+        }
+        }
+        /* FIXED MAROON NAVBAR AFTER SCROLL */
+.navbar-fixed {
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    z-index: 99999;
+}
+
+
+    /* DESKTOP */
+.carousel-item img {
+    width: 100%;
+    height: 520px;
+    object-fit: contain;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .carousel-item img {
+      height: auto !important;     /* Let image adjust automatically */
+      max-height: 380px;           /* Optional: limit height */
+      object-fit: contain !important;
+  }
+}
+
+ .title-text {
+  color: #7a1212;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.divider {
+  width: 90px;
+  height: 4px;
+  background: #7a1212;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+
+.info-text {
+  color: #5a0f0f;
+  font-size: 17px;
+  line-height: 1.8;
+  text-align: justify;   /* ✅ Added justify */
+}
+
+.disclaimer-box {
+  background: #fff7f7;
+  border-left: 5px solid #7a1212;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.btn-custom {
+  background: #7a1212;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background: #5a0f0f;
+}
+/* ----------- MEDIA QUERY FOR SMALL SCREENS ----------- */
+@media (max-width: 768px) {
+
+  .title-text {
+    text-align: center !important;
+    font-size: 22px;
+  }
+
+  .info-text {
+    text-align: justify;
+    font-size: 15px;
+  }
+
+  .divider {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn-custom {
+    display: inline-block;
+    margin: 0 auto;
+  }
+
+  .disclaimer-box {
+    margin-top: 20px;
+  }
+
+  img.img-fluid {
+    margin-bottom: 20px;
+  }
+}
+
+/* ----------- EXTRA SMALL SCREENS ----------- */
+@media (max-width: 576px) {
+
+  .title-text {
+    font-size: 20px;
+  }
+
+  .info-text {
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+
+}
+  .timing-box {
+    background: #7a1212;       /* 🔥 Maroon Background */
+    border-left: 5px solid #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+
+  .timing-title {
+    color: #ffd97a;            /* White title for contrast */
+    font-weight: 700;
+    font-size: 22px;
+  }
+
+  .timing-text {
+    font-size: 17px;
+    color: #f8e9e9;            /* Soft light pink text */
+    margin-bottom: 8px;
+  }
+
+  .btn-donate {
+    background: #ffffff;
+    color: #7a1212;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: .3s;
+  }
+
+  .btn-donate:hover {
+    background: #f8e9e9;
+    color: #7a1212;
+  }
+
+  hr {
+    border-top: 1px solid #f3dcdc;
+  }
+     .three-img-slider {
+      height: 450px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .carousel-item {
+      transition: transform 0.6s ease-in-out; /* smooth movement */
+    }
+
+/* .carousel-control-prev,
+.carousel-control-next {
+  width: 50px;               
+  height: 50px;
+  background-color: #fbeece;  
+  border-radius: 50%;        
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 1;                
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: #5a0f0f;  
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);        
+} */
+
+     .homam-title {
+      text-align: center;
+      font-size: 32px;
+      font-weight: 800;
+      color: #7a1212;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+   .homam-divider {
+      width: 120px;
+      height: 4px;
+      background: #7a1212;
+      border-radius: 6px;
+      margin: 0 auto 30px auto;
+    }
+
+
+      /* MAIN SECTION */
+      .service-wrapper {
+        padding: 50px 0 70px;
+      }
+
+      /* SECTION TITLE */
+      .section-heading {
+        text-align: center;
+        font-size: 34px;
+        font-weight: 800;
+        color: #7a1212;
+      }
+
+      .section-heading-line {
+        width: 120px;
+        height: 5px;
+        background: #7a1212;
+        border-radius: 8px;
+        margin: 10px auto 40px;
+      }
+
+      /* PANEL STYLE */
+      .service-panel {
+        background: linear-gradient(135deg, #7a1212, #b02727);
+        padding: 40px 35px;
+        border-radius: 30px;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
+        height: 100%;
+      }
+
+      .service-panel.gold {
+        background: linear-gradient(135deg, #d5a32f, #f0ce62);
+        color: #3d280b;
+      }
+
+      /* Decorative wave */
+      .service-panel::after {
+        content: "";
+        position: absolute;
+        bottom: -50px;
+        right: -50px;
+        width: 180px;
+        height: 180px;
+        background: rgba(255, 255, 255, 0.18);
+        border-radius: 50%;
+      }
+
+      .service-icon img {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 15px;
+      }
+
+      .service-title {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      .service-list li {
+        list-style: none;
+        font-size: 16px;
+        padding: 7px 0;
+        opacity: 0.95;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .service-list li::before {
+        content: "✔";
+        color: #fff;
+        font-weight: bold;
+      }
+
+      .service-panel.gold li::before {
+        color: #7a1212;
+      }
+
+      /* Hover effect */
+      .service-panel:hover {
+        transform: translateY(-10px);
+        transition: 0.35s ease;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+
+      
+/* Section Title */
+.royal-heading {
+  font-size: 38px;
+  font-weight: 900;
+  text-align: center;
+  color: #7a1212;
+  text-transform: uppercase;
+}
+
+.royal-line {
+  width: 180px;
+  height: 5px;
+  background: linear-gradient(to right, #7a1212, #b88a2b);
+  border-radius: 10px;
+  margin: 12px auto 45px;
+}
+
+/* Main grid */
+.royal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 28px;
+}
+
+/* GOLD FRAME BOX */
+.royal-box {
+  background: #7a1212;
+  padding: 25px;
+  border-radius: 18px;
+  border: 5px solid #d4b15c;
+  text-align: center;
+  color: #fff;
+  transition: 0.35s;
+  box-shadow: 0px 12px 35px rgba(0,0,0,0.20);
+}
+
+.royal-box:hover {
+  transform: translateY(-10px);
+}
+
+/* ICON ROUND GOLD */
+.royal-icon {
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle at top, #ffe9a7, #d4b15c);
+  border-radius: 50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin: 0 auto 12px;
+}
+
+/* Label */
+.royal-text {
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff2d9;
+}
+
+svg { width: 40px; height: 40px; fill:#7a1212; }
+
+
+.account-section {
+  padding: 60px 0;
+}
+
+/* IMAGE TITLES */
+.img-title {
+  text-align: center;
+  font-weight: 700;
+  color: #7a1212;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+/* LEFT IMAGES */
+.acc-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 4px solid #d4b15c;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  transition: 0.3s ease-in-out;
+}
+
+.acc-img:hover {
+  transform: translateY(-8px);
+}
+
+/* RIGHT SIDE BOX */
+.account-box {
+  background: #7a1212;
+  border: 6px solid #d4b15c;
+  border-radius: 18px;
+  padding: 35px;
+  color: #fffdf5;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.30);
+}
+
+.account-title {
+  font-size: 32px;
+  font-weight: 900;
+  color: #f8d47e;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.account-line {
+  width: 120px;
+  height: 4px;
+  background: #f8d47e;
+  border-radius: 10px;
+  margin-bottom: 22px;
+}
+
+.account-text {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #fffbe8;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .acc-img {
+    height: 170px;
+  }
+  .account-title {
+    text-align:center;
+  }
+  .account-line {
+    margin-left:auto;
+    margin-right:auto;
+  }
+}
+/* 🔥 PERFECT MOBILE SUBMENU (NO HIDE, OPENS DOWNWARD) */
+@media (max-width: 991.98px) {
+
+  /* Hide by default */
+  .dropdown-submenu .submenu {
+      display: none !important;
+      position: relative !important;
+      left: 0 !important;      /* ❗ do not move right */
+      top: 0 !important;
+      margin: 8px 0 8px 18px;  /* indent */
+      background: #fee9cd;
+      border-left: 3px solid #d4a041;
+      padding-left: 10px;
+      width: 100% !important;  /* Full width inside menu */
+  }
+
+  /* Opened submenu */
+  .dropdown-submenu.open .submenu {
+      display: block !important;
+  }
+
+  /* Prevent dropdown auto-close */
+  .dropdown-menu {
+      position: relative !important;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,     // smooth animation
+    easing: 'ease-in-out', 
+    once: true,         // animate only once
+  });
+</script>
+
+<!-- NAVBAR -->
+<nav class="navbar temple-navbar ">
+  <div class="container-fluid d-flex align-items-center justify-content-between">
+
+    <!-- Left Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/danvantriswami1.png" data-aos="zoom-in" alt="Left Logo" class="nav-logo">
+    </a>
+
+    <!-- Center Title -->
+    <div class="mx-auto text-center">
+      <div class="navbar-title" data-aos="zoom-in">
+        Sri Muralidhara Swamigal's<br>
+        <strong>SRI DANVANTRI AROGYA PEEDAM</strong>
+        <small>Spreading its Healing Rays Universal Peedam (Research & Sacred centre)</small>
+        <small>ISO 9001:14000 Certification</small>
+      </div>
+    </div>
+
+    <!-- Right Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/swami.png" data-aos="zoom-in" alt="Right Logo" class="nav-logo">
+    </a>
+
+  </div>
+</nav>
+  <!-- ========================= NAVBAR ========================= -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon" style="filter: invert(100%)"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+        
+        <ul class="navbar-nav mx-auto">
+
+            <!-- HOME -->
+            <li class="nav-item" data-aos="zoom-in"><a class="nav-link" href="index.html">Home</a></li>
+
+            <!-- ABOUT DANVANTRI -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-aos="zoom-in" href="#" data-bs-toggle="dropdown">About Danvantri</a>
+            
+            <ul class="dropdown-menu">
+
+                <!-- About Peedam -->
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">About Peedam</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="Specialities.html">Specialities</a></li>
+                    <li><a class="dropdown-item" href="Objectives.html">Objectives</a></li>
+                    <li><a class="dropdown-item" href="Unique-Features.html">Unique Features</a></li>
+                    <li><a class="dropdown-item" href="Prasadam.html">Prasadam</a></li>
+                    <li><a class="dropdown-item" href="Danvantri-Peedam.html">Danvantri Peedam</a></li>
+                    <li><a class="dropdown-item" href="Homam-Timings.html">Homam Timings</a></li>
+                </ul>
+                </li>
+
+                <!-- About Swamigal -->
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Muralidhara Swamigal Dhanvanthri Temple</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="Achievements.html">Achievements</a></li>
+                </ul>
+                </li>
+
+                <li><a class="dropdown-item" href="Devotees-Feedback.html">Devotees Feedback</a></li>
+                <li><a class="dropdown-item" href="SevaAndHomam.html">Seva And Homam</a></li>
+                <li><a class="dropdown-item" href="Parikaaram.html">Pariharam</a></li>
+                <li><a class="dropdown-item" href="Regulations.html">Regulations</a></li>
+                <li><a class="dropdown-item" href="Facilities.html">Facilities</a></li>
+                <li><a class="dropdown-item" href="Landmark.html">Landmark</a></li>
+
+            </ul>
+            </li>
+
+            <!-- EVENTS -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-aos="zoom-in">Events</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="RecentPastEvents.html">Recent Past Events</a></li>
+                <li><a class="dropdown-item" href="upcoming-events.html">Upcoming Events</a></li>
+            </ul>
+            </li>
+
+            <!-- SERVICES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-aos="zoom-in">Services</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Charity.html">Charity</a></li>
+                <li><a class="dropdown-item" href="Religious.html">Religious</a></li>
+                <li><a class="dropdown-item" href="General.html">General</a></li>
+            </ul>
+            </li>
+
+            <!-- ACTIVITIES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-aos="zoom-in">Activities</a>
+            <ul class="dropdown-menu">
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Booking</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="homam.html">Homam</a></li>
+                    <li><a class="dropdown-item" href="Specialpooja.html">Special Poojas</a></li>
+                    <li><a class="dropdown-item" href="abisheka.html">Abisheka</a></li>
+                    <li><a class="dropdown-item" href="sharedhomam.html">Shared Homam</a></li>
+                </ul>
+                </li>
+                <li><a class="dropdown-item" href="SpecialPujas.html">Special Poojas</a></li>
+                <!-- <li><a class="dropdown-item" href="">Sevas</a></li> -->
+                <li><a class="dropdown-item" href="Publications.html">Publication</a></li>
+            </ul>
+            </li>
+
+            <!-- GALLERY -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-aos="zoom-in">Gallery</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Media.html">Media</a></li>
+                <li><a class="dropdown-item" href="Gallery.html">Photo gallery</a></li>
+                <!-- <li><a class="dropdown-item" href="#">Video gallery</a></li> -->
+            </ul>
+            </li>
+
+            <!-- DEITIES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" data-aos="zoom-in">Deities</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="nationaldeities.html">National Deities</a></li>
+                <li><a class="dropdown-item" href="maindeities.html">Main Deities</a></li>
+                <li><a class="dropdown-item" href="servicesdeities.html">Services Deities</a></li>
+                <li><a class="dropdown-item" href="magapeedam.html">Mahapeedam</a></li>
+            </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="location.html"data-aos="zoom-in">Location</a></li>
+            <!-- <li class="nav-item"><a class="nav-link" href="#">Homam</a></li> -->
+
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- ========================= HERO CAROUSEL ========================= -->
+    <section>
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="images/Screenshot 2025-11-21 112419.png" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/c2.png" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/c4.png" class="d-block w-100">
+        </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+    </section>
+
+
+    <div class="container-fluid bg-white">
+   <section class="py-5">
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-md-5 mb-4 mb-md-0 left-image">
+        <img src="images/danvantriswami1.png" data-aos="zoom-in" class="img-fluid " alt="Temple Image">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-md-7">
+
+        <!-- Title -->
+        <h2 class="title-text mb-2 text-md-start text-center" data-aos="fade-left">
+          Welcome to Sri Danvantri Arogya Peedam !
+        </h2>
+
+        <div class="divider mx-md-0 mx-auto" data-aos="fade-left"></div>
+
+        <!-- Text -->
+        <p class="info-text " data-aos="fade-left">
+          Temple to visit in Vellore Danvantri Arogya Peedam is a place of healing,
+          of and for the people. For this cause, all strains and pains, taken by a 
+          single person Sri Muralidhara Swami, his two daughters, who had shouldered 
+          and co-operated with the Swamigal to bring this dream came true – such an 
+          astonishing and astounding effort by this single family for the welfare of 
+          the human suffering throughout the world.
+        </p>
+
+        <!-- Button -->
+        <div class="text-md-start text-center mt-3 mb-4" data-aos="fade-left">
+          <a href="#" class="btn btn-custom">Read More</a>
+        </div>
+
+        <!-- Disclaimer -->
+        <h5 class="title-text text-md-start text-center mt-4" data-aos="fade-left">DISCLAIMER</h5>
+        <div class="divider mx-md-0 mx-auto"data-aos="fade-left"></div>
+
+        <div class="disclaimer-box"data-aos="fade-left">
+          <p class="info-text m-0" >
+            Contributions received from devotees are voluntary for performing Pooja 
+            and Peedam construction. We never force or influence anyone. All donations 
+            are non-refundable and any issues arising from contributions must be handled 
+            solely by the devotee.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+</div>
+<section class="event-marquee">
+  <div class="event-track">
+    <span>
+      📢 Upcoming Events – Sri Panchamuga Varahi 1000kg Kumkum Abishegam  
+      18.1.2026 to 28.1.2026 – Starting on 18/01/2026 &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+    </span>
+
+    <span>
+      📢 Upcoming Events – Sri Panchamuga Varahi 1000kg Kumkum Abishegam  
+      18.1.2026 to 28.1.2026 – Starting on 18/01/2026 &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+    </span>
+
+    <span>
+      📢 Upcoming Events – Sri Panchamuga Varahi 1000kg Kumkum Abishegam  
+      18.1.2026 to 28.1.2026 – Starting on 18/01/2026 &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+    </span>
+  </div>
+</section>
+
+<style>
+/* MAIN CONTAINER */
+.event-marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #7a1212;
+  padding: 12px 0;
+  border-top: 3px solid #d4b15c;
+  border-bottom: 3px solid #d4b15c;
+}
+
+/* TRACK THAT MOVES */
+.event-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 18s linear infinite;
+}
+
+/* TEXT STYLE */
+.event-track span {
+  white-space: nowrap;
+  color: #ffd97a;
+  font-size: 18px;
+  font-weight: 600;
+  padding-right: 40px;
+}
+
+/* ANIMATION */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile Optimization */
+@media(max-width: 576px) {
+  .event-track span {
+    font-size: 15px;
+  }
+}
+
+</style>
+
+
+<section class="py-5">
+  <div class="container">
+
+    <div class="timing-box text-center" data-aos="fade-up"
+     data-aos-duration="3000">
+
+      <h4 class="timing-title mb-3">DARSHAN TIMING</h4>
+      <p class="timing-text">8.00 AM to 7.00 PM</p>
+
+      <h5 class="timing-title mt-4 mb-2">APPROXIMATELY VISITING TIME</h5>
+      <p class="timing-text">1 Hour + Travelling Time</p>
+
+      <hr>
+
+      <h5 class="timing-title mt-3">DONATE NOW</h5>
+      <p class="timing-text">Show your support to the Peedam by generously.</p>
+
+      <a href="donation-account.html" class="btn btn-donate mt-2">Donate Now</a>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<div class="container py-4">
+  <h2 class="homam-title" data-aos="zoom-in">Our Homam</h2>
+  <div class="homam-divider"></div>
+  <!-- MULTI-ITEM SLIDER -->
+  <div id="multiImageCarousel" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+      <!-- Wrapper for dynamic sliding -->
+      <div class="carousel-item active">
+        <div class="row">
+          <div class="col-md-4" data-aos="zoom-in"><img src="images/a1.jpg" class="three-img-slider"></div>
+          <div class="col-md-4" data-aos="zoom-in"><img src="images/a2.jpg" class="three-img-slider"></div>
+          <div class="col-md-4" data-aos="zoom-in"><img src="images/a3.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a4.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a5.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a6.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a7.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a8.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a9.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a10.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a11.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a12.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a13.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a14.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a15.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a16.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a17.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a18.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a19.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a20.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a21.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a22.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a23.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a24.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><img src="images/a25.jpg" class="three-img-slider"></div>
+          <div class="col-md-4"><img src="images/a26.jpg" class="three-img-slider"></div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- CONTROLS -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+
+ <section class="service-wrapper">
+      <div class="container">
+        <!-- MAIN HEADING -->
+        <h2 class="section-heading" data-aos="zoom-in">Our Puja & Homam Services</h2>
+        <div class="section-heading-line"></div>
+
+        <div class="row g-4">
+          <!-- PUJAS PANEL -->
+          <div class="col-lg-6"data-aos="zoom-in">
+            <div class="service-panel">
+              <div class="service-icon">
+                <i
+                  class="bi bi-flower1"
+                  style="font-size: 55px; color: #f5d27d"
+                ></i>
+              </div>
+
+              <h3 class="service-title">Pujas & Rituals</h3>
+
+              <ul class="service-list">
+                <li>Pujas for Wealth</li>
+                <li>Pujas for Health</li>
+                <li>Pujas for Peace</li>
+                <li>Puja for Conceiving a Child</li>
+                <li>Pujas for Marriage</li>
+                <li>Puja for Relationship Problems</li>
+                <li>Pujas for Graha Dosha Nivarti</li>
+                <li>Pujas for Alleviating Negativity</li>
+                <li>Pujas for Nakshatra Santhi</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- HOMAM PANEL -->
+          <div class="col-lg-6"data-aos="zoom-in">
+            <div class="service-panel gold">
+              <div class="service-icon">
+                <i
+                  class="bi bi-fire"
+                  style="font-size: 60px; color: #7a1212"
+                ></i>
+              </div>
+
+              <h3 class="service-title">Homams, Yagam & Pooja</h3>
+
+              <ul class="service-list">
+                <li>Homams for Alleviating Negativity</li>
+                <li>Homams for Conceiving a Child</li>
+                <li>Homams for Education</li>
+                <li>Homams for Graha Dosha Nivarti</li>
+                <li>Homams for Health</li>
+                <li>Homams for Marriage</li>
+                <li>Homams for Spiritual & Materialistic Elevation</li>
+                <li>Homams for Support in Misery</li>
+                <li>Homams for Vaastu related problems</li>
+                <li>Homams for Wealth</li>
+                <li>Homams for Ganesh</li>
+                <li>Homams for Kubera</li>
+                <li>Homams for Navagraha</li>
+                <li>Homams for Shiva</li>
+                <li>Homams for Surya</li>
+                <li>Homams for Vishnu</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<div class="container-fluid" style="background-color: #b88a2b;">
+    <section class="py-5">
+  <div class="container">
+
+    <!-- HEADING -->
+    <h2 class="royal-heading" data-aos="zoom-in">Our Facilities</h2>
+    <div class="royal-line"></div>
+
+    <!-- GRID -->
+    <div class="royal-grid">
+
+      <!-- 1 Wheelchair -->
+      <div class="royal-box" data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M4.5 10.5a2 2 0 1 0 1.415 3.415l-.707-.707A1 1 0 1 1 4.5 11.5a1 1 0 0 1 .707.293l.707-.707A2 2 0 0 0 4.5 10.5z"/>
+            <path d="M6 3a2 2 0 1 1 4 0 2 2 0 0 1-4 0z"/>
+            <path d="M11 5H8.5v1H10l2 6h3v-1h-2.236l-2-6A1 1 0 0 0 11 5z"/>
+            <path d="M7.5 6.5 5 12.5l.894.447L8.5 7h1v-1h-2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Wheelchair</div>
+      </div>
+
+      <!-- 2 Parking -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M4 3h6a3 3 0 1 1 0 6H4V3zm6 4a1 1 0 1 0 0-2H5v2h5z"/>
+            <path d="M2 1h8a5 5 0 0 1 0 10H2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Parking</div>
+      </div>
+
+      <!-- 3 Dining Hall -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M4 1h8v2H4z"/>
+            <path d="M1 3h14v2H1z"/>
+            <path d="M2 6h12v8H2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Dining Hall</div>
+      </div>
+
+      <!-- 4 Restrooms -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M4 2h8v12H4z"/>
+            <path d="M2 6h12v1H2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Restrooms</div>
+      </div>
+
+      <!-- 5 Drinking Water -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M8 0c2 4 5 6 5 9a5 5 0 0 1-10 0c0-3 3-5 5-9z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Drinking Water</div>
+      </div>
+
+      <!-- 6 Fire Safety -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M8 0s3 3 3 6a3 3 0 1 1-6 0c0-3 3-6 3-6z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Fire Safety</div>
+      </div>
+
+      <!-- 7 First Aid -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M7 1h2v5h5v2H9v5H7V8H2V6h5z"/>
+          </svg>
+        </div>
+        <div class="royal-text">First Aid Centre</div>
+      </div>
+
+      <!-- 8 Infant Feeding Room -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <circle cx="8" cy="4" r="3"/>
+            <path d="M2 14s2-4 6-4 6 4 6 4z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Infant Feeding Room</div>
+      </div>
+
+      <!-- 9 Cloak Room -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M2 4h12v10H2z"/>
+            <path d="M5 4V2h6v2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Cloak Room</div>
+      </div>
+
+      <!-- 10 Library -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M2 2h12v12H2z"/>
+            <path d="M5 2v12"/>
+          </svg>
+        </div>
+        <div class="royal-text">Library</div>
+      </div>
+
+      <!-- 11 Happy Homes -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M8 1l7 7H1z"/>
+            <path d="M3 8h10v7H3z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Happy Homes</div>
+      </div>
+
+      <!-- 12 Meditation Hall -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <circle cx="8" cy="4" r="3"/>
+            <path d="M2 15h12"/>
+          </svg>
+        </div>
+        <div class="royal-text">Meditation Hall</div>
+      </div>
+
+      <!-- 13 Generator -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M6 1l4 6H7l3 8-4-7h3z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Generator</div>
+      </div>
+
+      <!-- 14 Children Park -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <circle cx="8" cy="5" r="3"/>
+            <path d="M2 15s2-6 6-6 6 6 6 6z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Children's Park</div>
+      </div>
+
+      <!-- 15 Medical Unit -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M7 1h2v5h5v2H9v5H7V8H2V6h5z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Medical Unit</div>
+      </div>
+
+      <!-- 16 Herbal Farm -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M8 0c5 5 1 10-4 10 5 0 9 5 4 10C3 15 7 10 8 10 ."/>
+          </svg>
+        </div>
+        <div class="royal-text">Herbal Farm</div>
+      </div>
+
+      <!-- 17 Yoga Center -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <circle cx="8" cy="3" r="2"/>
+            <path d="M2 15l6-7 6 7"/>
+          </svg>
+        </div>
+        <div class="royal-text">Yoga Center</div>
+      </div>
+
+      <!-- 18 Sanskrit Classes -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <rect x="2" y="2" width="12" height="12"/>
+            <path d="M4 4h8"/>
+          </svg>
+        </div>
+        <div class="royal-text">Sanskrit Classes</div>
+      </div>
+
+      <!-- 19 Anatomic Therapy -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M8 0c3 3 8 5 8 9a8 8 0 1 1-16 0c0-4 5-6 8-9z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Anatomic Therapy</div>
+      </div>
+
+      <!-- 20 Mind & Soul Clinic -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M4 0a2 2 0 0 0-2 2v3.5a3.5 3.5 0 0 0 0 7A2.5 2.5 0 0 0 4.5 16H5V0H4z"/>
+            <path d="M11 0h-1v16h1.5A2.5 2.5 0 0 0 14 13.5a3.5 3.5 0 0 0 0-7V2a2 2 0 0 0-2-2z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Mind & Soul Clinic</div>
+      </div>
+
+      <!-- 21 Dormitory -->
+      <div class="royal-box"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="royal-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M2 1h12v14H2z"/>
+            <path d="M4 6h8v4H4z"/>
+          </svg>
+        </div>
+        <div class="royal-text">Dormitory</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+</div>
+
+<section class="dh-section py-5">
+
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- Danvantri Homam -->
+      <div class="col-md-6"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="dh-box text-center">
+          <h3 class="dh-title">For Danvantri Homam</h3>
+          <a href="form1.html" class="dh-btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Other Homam -->
+      <div class="col-md-6"data-aos="fade-up"
+     data-aos-duration="3000">
+        <div class="dh-box text-center">
+          <h3 class="dh-title">For Other Homam</h3>
+          <a href="form2.html" class="dh-btn">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<style>
+.dh-box {
+  background: #fff;
+  border: 1px solid #e6d4a6;
+  padding: 35px 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: .3s ease;
+}
+
+.dh-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.dh-title {
+  color: #7a1212;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.dh-btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #b88629, #eccc82);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  transition: .2s ease;
+}
+
+.dh-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(200,150,50,0.25);
+}
+</style>
+
+
+
+
+<section class="account-section">
+  <div class="container">
+
+    <div class="row align-items-center g-4">
+
+      <!-- LEFT IMAGES WITH TITLES -->
+      <div class="col-md-6">
+
+        <div class="row g-4">
+
+          <!-- IMAGE 1 -->
+          <div class="col-6"data-aos="zoom-in">
+            <div class="img-title">For Location Scan</div>
+            <img src="images/q1.png" class="acc-img" alt="Location Scan QR">
+          </div>
+
+          <!-- IMAGE 2 -->
+          <div class="col-6"data-aos="zoom-in">
+            <div class="img-title">For Payments</div>
+            <img src="images/q2.jpg" class="acc-img" alt="Payment QR">
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT ACCOUNT BOX -->
+      <div class="col-md-6"data-aos="zoom-in">
+        <div class="account-box">
+
+          <h2 class="account-title">Account Details</h2>
+          <div class="account-line"></div>
+
+          <p class="account-text"><b>Name :</b> Sri Muralidhara Swamigal</p>
+          <p class="account-text"><b>Bank Name :</b> State Bank of India</p>
+          <p class="account-text"><b>Account Number :</b> 10917462439</p>
+          <p class="account-text"><b>Branch :</b> Walajapet</p>
+          <p class="account-text"><b>Bank Code :</b> 0775</p>
+          <p class="account-text"><b>IFSC Code :</b> SBIN0000775</p>
+          <p class="account-text"><b>GPay Number :</b> 9443330203</p>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== MAIN TEMPLE FOOTER ===================== -->
+<footer class="temple-footer py-5">
+  <div class="container" style="padding-top: 30px; padding-bottom: 30px;">
+
+    <div class="row text-center text-md-start g-4">
+
+      <!-- ========= COLUMN 1: TEMPLE NAME ========= -->
+      <div class="col-md-3">
+        <h4 class="footer-main-title" data-aos="zoom-in">Sri Muralidhara Swamigal's</h4>
+        <h3 class="footer-sub-title"data-aos="zoom-in">SRI DANVANTRI AROGYA PEEDAM</h3>
+        <p class="footer-tagline"data-aos="zoom-in">
+          Spreading its Healing Rays Universal Peedam<br>
+          (Research & Sacred centre)
+        </p>
+      </div>
+
+      <!-- ========= COLUMN 2: QUICK LINKS ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">Quick Links</h5>
+        <p class="footer-text"data-aos="zoom-in"><a href="index.html">Home</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Specialities.html">About</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="RecentPastEvents.html">Events</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Charity.html">Services</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Gallery.html">Gallery</a></p>
+      </div>
+
+      <!-- ========= COLUMN 3: CONTACT ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">Contact Details</h5>
+        <p class="footer-text"data-aos="zoom-in">
+          Danvantri Nagar, Kilpudupet, Walajapet - 632513,<br>
+          Ranipet District, Tamil Nadu, India.
+        </p>
+        <p class="footer-text mb-0" data-aos="zoom-in">
+          E-mail:
+          <a href="mailto:danvantripeedam@gmail.com">danvantripeedam@gmail.com</a><br>
+          Mobile:
+          <a href="tel:+919443330203">+91-9443330203</a>
+        </p>
+      </div>
+
+      <!-- ========= COLUMN 4: DARSHAN & SOCIAL ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">The Temple Dharsan Timings</h5>
+        <p class="footer-text"data-aos="zoom-in">08.00 AM to 07.00 PM</p>
+
+        <h5 class="footer-heading mt-3"data-aos="zoom-in">Follow Us</h5>
+        <div class="social-icons mt-2"data-aos="zoom-in">
+          <a href="https://www.facebook.com/danvantripeedam"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/sridanvantri/"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/sridanvantritemple"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-linkedin"></i></a>
+          <a href="https://x.com/danvantripeedam"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+<!-- ===================== COPYRIGHT FOOTER ===================== -->
+<footer class="bottom-footer text-center py-3">
+  © 2025 Optimista. All Rights Reserved.
+</footer>
+
+<!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<!-- ===================== FOOTER CSS ===================== -->
+<style>
+/* ===================== FOOTER DESIGN ===================== */
+.temple-footer {
+  background: linear-gradient(to right, #5a0f0f, #7a1212);
+  color: #f3e3c6;
+  border-top: 6px solid #d4b15c;
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+}
+
+/* Column 1 – Temple Name */
+.footer-main-title {
+  color: #ffd97a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.footer-sub-title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  margin-top: 5px;
+}
+
+.footer-tagline {
+  color: #f8e9c8;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Column Headings */
+.footer-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffd97a;
+  margin-bottom: 5px;
+}
+
+/* Text */
+.footer-text {
+  font-size: 15px;
+  color: #f7e7d1;
+  line-height: 1.7;
+}
+
+/* Links */
+.footer-text a {
+  color: #ffd97a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* SOCIAL ICONS */
+.social-icons a {
+  font-size: 24px;
+  color: #ffd97a;
+  margin-right: 12px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* COPYRIGHT FOOTER */
+.bottom-footer {
+  background: #4a0b0b;
+  color: #f8e9c8;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-top: 2px solid #d4b15c;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .footer-sub-title { font-size: 20px; }
+  .footer-main-title { font-size: 18px; }
+  .footer-text { font-size: 14px; }
+  .temple-footer { padding-top: 60px !important; padding-bottom: 60px !important; }
+}
+</style>
+
+
+    <!-- Bootstrap JS -->
+
+    <script>
+    // mobile submenu toggle
+    (function(){
+    const mq = window.matchMedia('(max-width: 991.98px)');
+    if(!mq.matches) return;
+
+    document.querySelectorAll('.dropdown-submenu > a.dropdown-toggle').forEach(a=>{
+        a.addEventListener('click', function(e){
+        e.preventDefault();
+        this.parentElement.classList.toggle('open-mobile');
+        });
+    });
+    })();
+    </script>
+
+
+<script>
+window.addEventListener("scroll", function () {
+    let topNavHeight = document.querySelector(".temple-navbar").offsetHeight;
+    let secondNav = document.querySelector(".navbar-custom");
+
+    if (window.scrollY > topNavHeight) {
+        secondNav.classList.add("navbar-fixed");
+    } else {
+        secondNav.classList.remove("navbar-fixed");
+    }
+});
+</script>
+<script>document.querySelectorAll(".dropdown-submenu > a").forEach(function(el) {
+    el.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        let parent = this.parentElement;
+
+        // Close other submenus
+        document.querySelectorAll(".dropdown-submenu").forEach(function(item) {
+            if (item !== parent) {
+                item.classList.remove("open");
+            }
+        });
+
+        // Toggle current submenu
+        parent.classList.toggle("open");
+    });
+});
+</script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

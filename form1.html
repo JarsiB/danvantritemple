@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Danvantri Temple</title>
+<link rel="icon" type="image/png" href="images/danvantriswami1.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<style>
+/* Global reset */
+html, body {
+  overflow-x: hidden !important;
+  scroll-behavior: smooth;
+}
+
+/* Top Header — Temple Theme */
+.temple-navbar {
+  background: #d97706;
+  color: #fff;
+  padding: 5px 20px;
+}
+
+/* Logo Default (Desktop) */
+.nav-logo {
+  height: 150px;
+  width: 120px;
+  object-fit: contain;
+}
+
+/* Title Default */
+.navbar-title {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.navbar-title small {
+  font-size: 15px;
+  display: block;
+  margin-top: 2px;
+}
+
+/* ----------------------------------
+   📱 MOBILE DEVICES (<576px)
+---------------------------------- */
+@media (max-width: 576px) {
+  .nav-logo {
+    height: 60px;
+    width: 60px;
+  }
+
+  .temple-navbar {
+    padding: 5px 10px;
+  }
+
+  .navbar-title {
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .navbar-title strong {
+    font-size: 17px;
+  }
+
+  .navbar-title small {
+    font-size: 11px;
+  }
+}
+
+/* ----------------------------------
+   📱 TABLETS (576px–767px)
+---------------------------------- */
+@media (min-width: 576px) and (max-width: 767px) {
+  .nav-logo {
+    height: 90px;
+    width: 90px;
+  }
+
+  .navbar-title {
+    font-size: 18px;
+  }
+
+  .navbar-title small {
+    font-size: 13px;
+  }
+}
+
+/* ----------------------------------
+   🖥️ SMALL LAPTOP (768px–991px)
+---------------------------------- */
+@media (min-width: 768px) and (max-width: 991px) {
+  .nav-logo {
+    height: 120px;
+    width: 110px;
+  }
+
+  .navbar-title {
+    font-size: 20px;
+  }
+}
+
+/* ----------------------------------
+   🖥️ LARGE SCREENS (>992px)
+---------------------------------- */
+@media (min-width: 992px) {
+  .navbar-title {
+    font-size: 26px;
+  }
+
+  .navbar-title small {
+    font-size: 16px;
+  }
+}
+ :root{
+        --maroon-dark: #5a0f0f;
+        --maroon: #7a1212;
+        --gold: #ffd97a;
+        --light-bg: #f9f3f3;
+        }
+
+        body{
+        font-family: "Poppins", sans-serif;
+        background: var(--light-bg);
+        color: var(--maroon-dark);
+        }
+
+        /* ==========================
+        MAROON NAVBAR
+        =========================== */
+        .navbar-custom{
+        background: linear-gradient(to right, var(--maroon-dark), var(--maroon));
+        padding: 0.65rem 1rem;
+        box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+        }
+
+        /* 🔥 ALL NAV LINKS SAME SIZE AS HOME 🔥 */
+        .nav-link{
+        color: #ffffff !important;
+        font-weight: 600;
+        padding: 0.75rem 1.4rem !important;
+        font-size: 17px !important;
+        border-radius: 6px;
+        letter-spacing: 0.3px;
+        display: flex;
+        align-items: center;
+        transition: 0.25s ease;
+        
+        }
+
+        /* GOLD HOVER EFFECT */
+        .nav-link:hover{
+        color: var(--gold) !important;
+    
+        }
+
+        /* ==========================
+        DROPDOWNS
+        =========================== */
+        .dropdown-menu{
+        background: #fff1e1;
+        border: none;
+        min-width: 220px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .dropdown-item{
+        font-weight: 600;
+        padding: 0.6rem 1.1rem;
+        color: var(--maroon-dark) !important;
+        }
+
+        .dropdown-item:hover{
+        background: #f3d2b9;
+        }
+
+        /* SUBMENU RIGHT SIDE */
+        .dropdown-submenu{
+        position: relative;
+        }
+
+        .dropdown-submenu > .submenu{
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 100%;
+        min-width: 220px;
+        background: #fff1e1;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        border-radius: 6px;
+        padding: 0.25rem 0;
+        }
+
+        .dropdown-submenu:hover > .submenu{
+        display: block;
+        }
+
+        .dropdown-submenu > a::after{
+        content: "›";
+        float: right;
+        font-weight: bold;
+        color: var(--maroon-dark);
+        }
+
+        /* MOBILE SUBMENU */
+        @media (max-width: 991.98px){
+        .dropdown-submenu > .submenu{
+            position: static;
+            box-shadow: none;
+            display: none;
+        }
+        .dropdown-submenu.open-mobile > .submenu{
+            display: block;
+        }
+        }
+
+        /* FIX 2ND NAVBAR (Maroon Navbar) TO BE FIXED ON SCROLL */
+/* FIXED MAROON NAVBAR AFTER SCROLL */
+.navbar-fixed {
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    z-index: 99999;
+}
+
+
+  
+
+</style>
+
+</head>
+
+<body>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,     // smooth animation
+    easing: 'ease-in-out', 
+    once: true,         // animate only once
+  });
+</script>
+
+
+<!-- NAVBAR -->
+<nav class="navbar temple-navbar ">
+  <div class="container-fluid d-flex align-items-center justify-content-between">
+
+    <!-- Left Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/danvantriswami1.png" data-aos="zoom-in" alt="Left Logo" class="nav-logo">
+    </a>
+
+    <!-- Center Title -->
+    <div class="mx-auto text-center">
+      <div class="navbar-title" data-aos="zoom-in">
+        Sri Muralidhara Swamigal's<br>
+        <strong>SRI DANVANTRI AROGYA PEEDAM</strong>
+        <small>Spreading its Healing Rays Universal Peedam (Research & Sacred centre)</small>
+        <small>ISO 9001:14000 Certification</small>
+      </div>
+    </div>
+
+    <!-- Right Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/swami.png" data-aos="zoom-in" alt="Right Logo" class="nav-logo">
+    </a>
+
+  </div>
+</nav>
+  <!-- ========================= NAVBAR ========================= -->
+       <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon" style="filter: invert(100%)"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+        
+        <ul class="navbar-nav mx-auto">
+
+            <!-- HOME -->
+            <li class="nav-item" data-aos="zoom-in"><a class="nav-link" href="index.html">Home</a></li>
+
+            <!-- ABOUT DANVANTRI -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-aos="zoom-in" href="#" data-bs-toggle="dropdown">About Danvantri</a>
+            
+            <ul class="dropdown-menu">
+
+                <!-- About Peedam -->
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">About Peedam</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="Specialities.html">Specialities</a></li>
+                    <li><a class="dropdown-item" href="Objectives.html">Objectives</a></li>
+                    <li><a class="dropdown-item" href="Unique-Features.html">Unique Features</a></li>
+                    <li><a class="dropdown-item" href="Prasadam.html">Prasadam</a></li>
+                    <li><a class="dropdown-item" href="Danvantri-Peedam.html">Danvantri Peedam</a></li>
+                    <li><a class="dropdown-item" href="Homam-Timings.html">Homam Timings</a></li>
+                </ul>
+                </li>
+
+                <!-- About Swamigal -->
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Muralidhara Swamigal Dhanvanthri Temple</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="Achievements.html">Achievements</a></li>
+                </ul>
+                </li>
+
+                <li><a class="dropdown-item" href="Devotees-Feedback.html">Devotees Feedback</a></li>
+                <li><a class="dropdown-item" href="SevaAndHomam.html">Seva And Homam</a></li>
+                <li><a class="dropdown-item" href="Parikaaram.html">Pariharam</a></li>
+                <li><a class="dropdown-item" href="Regulations.html">Regulations</a></li>
+                <li><a class="dropdown-item" href="Facilities.html">Facilities</a></li>
+                <li><a class="dropdown-item" href="Landmark.html">Landmark</a></li>
+
+            </ul>
+            </li>
+
+            <!-- EVENTS -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-aos="zoom-in" href="#" data-bs-toggle="dropdown">Events</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="RecentPastEvents.html">Recent Past Events</a></li>
+                <li><a class="dropdown-item" href="upcoming-events.html">Upcoming Events</a></li>
+            </ul>
+            </li>
+
+            <!-- SERVICES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"data-aos="zoom-in" href="#" data-bs-toggle="dropdown">Services</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Charity.html">Charity</a></li>
+                <li><a class="dropdown-item" href="Religious.html">Religious</a></li>
+                <li><a class="dropdown-item" href="General.html">General</a></li>
+            </ul>
+            </li>
+
+            <!-- ACTIVITIES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-aos="zoom-in" href="#" data-bs-toggle="dropdown">Activities</a>
+            <ul class="dropdown-menu">
+                <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Booking</a>
+                <ul class="dropdown-menu submenu">
+                    <li><a class="dropdown-item" href="homam.html">Homam</a></li>
+                    <li><a class="dropdown-item" href="Specialpooja.html">Special Poojas</a></li>
+                    <li><a class="dropdown-item" href="abisheka.html">Abisheka</a></li>
+                    <li><a class="dropdown-item" href="sharedhomam.html">Shared Homam</a></li>
+                </ul>
+                </li>
+                <li><a class="dropdown-item" data-aos="zoom-in" href="SpecialPujas.html">Special Poojas</a></li>
+                <!-- <li><a class="dropdown-item" href="">Sevas</a></li> -->
+                <li><a class="dropdown-item" data-aos="zoom-in" href="Publications.html">Publication</a></li>
+            </ul>
+            </li>
+
+            <!-- GALLERY -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"data-aos="zoom-in" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Media.html">Media</a></li>
+                <li><a class="dropdown-item" href="Gallery.html">Photo gallery</a></li>
+                <!-- <li><a class="dropdown-item" href="#">Video gallery</a></li> -->
+            </ul>
+            </li>
+
+            <!-- DEITIES -->
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-aos="zoom-in" href="#" data-bs-toggle="dropdown">Deities</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="nationaldeities.html">National Deities</a></li>
+                <li><a class="dropdown-item" href="maindeities.html">Main Deities</a></li>
+                <li><a class="dropdown-item" href="servicesdeities.html">Services Deities</a></li>
+                <li><a class="dropdown-item" href="magapeedam.html">Mahapeedam</a></li>
+            </ul>
+            </li>
+
+            <li class="nav-item" data-aos="zoom-in"><a class="nav-link" href="location.html">Location</a></li>
+            <!-- <li class="nav-item"><a class="nav-link" href="#">Homam</a></li> -->
+
+        </ul>
+        </div>
+    </div>
+    </nav>
+    <section class="dh-form-section" data-aos="zoom-in">
+
+  <h2 class="dh-title" data-aos="zoom-in">Dhanvantri Homam - Book Now</h2>
+
+  <form class="dh-form">
+
+    <!-- NAME -->
+    <div class="dh-group">
+      <label>Name *</label>
+      <input type="text" placeholder="Please enter your Name *" required>
+    </div>
+
+    <!-- PHONE -->
+    <div class="dh-group">
+      <label>Phone *</label>
+      <input type="tel" placeholder="Please enter your phone" required>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="dh-group">
+      <label>Email *</label>
+      <input type="email" placeholder="Please enter your email *" required>
+    </div>
+
+    <!-- DHANVANTRI HOMAM SELECT -->
+    <div class="dh-group">
+      <label>Dhanvantri Homam *</label>
+      <select required>
+        <option value="">Choose any one</option>
+        <option>To Meet Swamigal</option>
+        <option>Dhanvantri Perumal Dharshan</option>
+        <option>Dhanvantri Homam/Yagam</option>
+        <option>Dhanvantri Special Pooja</option>
+      </select>
+    </div>
+
+    <!-- DONATION SELECT -->
+    <div class="dh-group">
+      <label>DONATIONS FOR CHARITIES</label>
+      <select>
+        <option value="">Choose any one</option>
+        <option>Annadhanam</option>
+       
+        <option>Cow Feeding</option>
+         <option>Gho Samrakshanam</option>
+        <option>Medical</option>
+        <option>Education</option>
+        <option>Nature Climatics</option>
+        <option>Construction</option>
+        <option>Marriage</option>
+      </select>
+    </div>
+
+    <!-- OTHER DETAILS -->
+    <div class="dh-group">
+      <label>Any Other Details</label>
+      <textarea rows="3" placeholder="Please enter any other details"></textarea>
+    </div>
+
+    <!-- SUBMIT BUTTON -->
+    <button class="dh-submit">Submit</button>
+
+  </form>
+</section>
+
+
+<style>
+/* Main Section */
+.dh-form-section {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fffdf8;
+  border-radius: 14px;
+  border: 1px solid #e7d7b3;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  font-family: "Poppins", sans-serif;
+}
+
+.dh-title {
+  text-align: center;
+  font-size: 30px;
+  color: #7a1212;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Form Grid */
+.dh-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+/* Full width fields */
+.dh-form .dh-group:nth-child(6),
+.dh-form .dh-group:nth-child(5),
+.dh-form .dh-group:nth-child(1) {
+  grid-column: span 2;
+}
+
+/* Inputs */
+.dh-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.dh-group label {
+  font-weight: 600;
+  color: #4b2d2d;
+  margin-bottom: 6px;
+}
+
+.dh-group input,
+.dh-group select,
+.dh-group textarea {
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #d8c89a;
+  outline: none;
+  background: white;
+}
+
+.dh-group input:focus,
+.dh-group select:focus,
+.dh-group textarea:focus {
+  border-color: #b7892a;
+}
+
+/* Submit Button */
+.dh-submit {
+  grid-column: span 2;
+  padding: 14px;
+  background: linear-gradient(90deg, #b77f20, #e6c16a);
+  color: white;
+  font-size: 17px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s ease;
+}
+
+.dh-submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(183,127,32,0.25);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .dh-form {
+    grid-template-columns: 1fr;
+  }
+  .dh-submit {
+    grid-column: span 1;
+  }
+}
+</style>
+
+<!-- Upcoming Events Section -->
+<section style="background:#7a1212; padding:25px 0; overflow:hidden;" class="mb-5">
+  
+  <div class="container text-center">
+
+    <h3 class="event-title mb-3">
+      Upcoming Events
+    </h3>
+
+    <p class="event-zoom-text">
+      Sri Panchamuga Varahi 1000kg Kumkum Abishegam — 
+      18.1.2026 to 28.1.2026 — Main Event Date: 18/01/2026
+    </p>
+
+  </div>
+
+</section>
+
+<style>
+
+/* TITLE */
+.event-title {
+  color: #ffd97a;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 28px;
+}
+
+/* ZOOM + GLOW ANIMATION TEXT */
+.event-zoom-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff7d6;
+  animation: zoomGlow 2.5s ease-in-out infinite;
+  text-shadow: 0px 0px 8px rgba(255, 215, 120, 0.9);
+}
+
+/* ANIMATION KEYFRAMES */
+@keyframes zoomGlow {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+    text-shadow: 0px 0px 6px rgba(255, 230, 150, 0.6);
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+    text-shadow: 0px 0px 15px rgba(255, 225, 90, 1),
+                 0px 0px 25px rgba(255, 180, 80, 0.9);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+    text-shadow: 0px 0px 6px rgba(255, 230, 150, 0.6);
+  }
+}
+
+/* MOBILE SIZE */
+@media (max-width: 576px) {
+  .event-title {
+    font-size: 22px;
+  }
+  .event-zoom-text {
+    font-size: 16px;
+  }
+}
+/* 🔥 PERFECT MOBILE SUBMENU (NO HIDE, OPENS DOWNWARD) */
+@media (max-width: 991.98px) {
+
+  /* Hide by default */
+  .dropdown-submenu .submenu {
+      display: none !important;
+      position: relative !important;
+      left: 0 !important;      /* ❗ do not move right */
+      top: 0 !important;
+      margin: 8px 0 8px 18px;  /* indent */
+      background: #fee9cd;
+      border-left: 3px solid #d4a041;
+      padding-left: 10px;
+      width: 100% !important;  /* Full width inside menu */
+  }
+
+  /* Opened submenu */
+  .dropdown-submenu.open .submenu {
+      display: block !important;
+  }
+
+  /* Prevent dropdown auto-close */
+  .dropdown-menu {
+      position: relative !important;
+  }
+}
+
+</style>
+
+<!-- ===================== MAIN TEMPLE FOOTER ===================== -->
+<footer class="temple-footer py-5">
+  <div class="container" style="padding-top: 30px; padding-bottom: 30px;">
+
+    <div class="row text-center text-md-start g-4">
+
+      <!-- ========= COLUMN 1: TEMPLE NAME ========= -->
+      <div class="col-md-3">
+        <h4 class="footer-main-title" data-aos="zoom-in">Sri Muralidhara Swamigal's</h4>
+        <h3 class="footer-sub-title"data-aos="zoom-in">SRI DANVANTRI AROGYA PEEDAM</h3>
+        <p class="footer-tagline"data-aos="zoom-in">
+          Spreading its Healing Rays Universal Peedam<br>
+          (Research & Sacred centre)
+        </p>
+      </div>
+
+      <!-- ========= COLUMN 2: QUICK LINKS ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">Quick Links</h5>
+        <p class="footer-text"data-aos="zoom-in"><a href="index.html">Home</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Specialities.html">About</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="RecentPastEvents.html">Events</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Charity.html">Services</a></p>
+        <p class="footer-text"data-aos="zoom-in"><a href="Gallery.html">Gallery</a></p>
+      </div>
+
+      <!-- ========= COLUMN 3: CONTACT ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">Contact Details</h5>
+        <p class="footer-text"data-aos="zoom-in">
+          Danvantri Nagar, Kilpudupet, Walajapet - 632513,<br>
+          Ranipet District, Tamil Nadu, India.
+        </p>
+        <p class="footer-text mb-0" data-aos="zoom-in">
+          E-mail:
+          <a href="mailto:danvantripeedam@gmail.com">danvantripeedam@gmail.com</a><br>
+          Mobile:
+          <a href="tel:+919443330203">+91-9443330203</a>
+        </p>
+      </div>
+
+      <!-- ========= COLUMN 4: DARSHAN & SOCIAL ========= -->
+      <div class="col-md-3">
+        <h5 class="footer-heading"data-aos="zoom-in">The Temple Dharsan Timings</h5>
+        <p class="footer-text"data-aos="zoom-in">08.00 AM to 07.00 PM</p>
+
+        <h5 class="footer-heading mt-3"data-aos="zoom-in">Follow Us</h5>
+        <div class="social-icons mt-2"data-aos="zoom-in">
+          <a href="https://www.facebook.com/danvantripeedam"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/sridanvantri/"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/sridanvantritemple"   target="_blank" 
+     rel="noopener noreferrer"class="social-link"data-aos="zoom-in"><i class="bi bi-linkedin"></i></a>
+          <a href="https://x.com/danvantripeedam"  target="_blank" 
+     rel="noopener noreferrer" class="social-link"data-aos="zoom-in"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+<!-- ===================== COPYRIGHT FOOTER ===================== -->
+<footer class="bottom-footer text-center py-3">
+  © 2025 Optimista. All Rights Reserved.
+</footer>
+
+<!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<!-- ===================== FOOTER CSS ===================== -->
+<style>
+/* ===================== FOOTER DESIGN ===================== */
+.temple-footer {
+  background: linear-gradient(to right, #5a0f0f, #7a1212);
+  color: #f3e3c6;
+  border-top: 6px solid #d4b15c;
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+}
+
+/* Column 1 – Temple Name */
+.footer-main-title {
+  color: #ffd97a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.footer-sub-title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  margin-top: 5px;
+}
+
+.footer-tagline {
+  color: #f8e9c8;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Column Headings */
+.footer-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffd97a;
+  margin-bottom: 5px;
+}
+
+/* Text */
+.footer-text {
+  font-size: 15px;
+  color: #f7e7d1;
+  line-height: 1.7;
+}
+
+/* Links */
+.footer-text a {
+  color: #ffd97a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* SOCIAL ICONS */
+.social-icons a {
+  font-size: 24px;
+  color: #ffd97a;
+  margin-right: 12px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* COPYRIGHT FOOTER */
+.bottom-footer {
+  background: #4a0b0b;
+  color: #f8e9c8;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-top: 2px solid #d4b15c;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .footer-sub-title { font-size: 20px; }
+  .footer-main-title { font-size: 18px; }
+  .footer-text { font-size: 14px; }
+  .temple-footer { padding-top: 60px !important; padding-bottom: 60px !important; }
+}
+</style>
+
+
+
+    <!-- Bootstrap JS -->
+
+    <script>
+    // mobile submenu toggle
+    (function(){
+    const mq = window.matchMedia('(max-width: 991.98px)');
+    if(!mq.matches) return;
+
+    document.querySelectorAll('.dropdown-submenu > a.dropdown-toggle').forEach(a=>{
+        a.addEventListener('click', function(e){
+        e.preventDefault();
+        this.parentElement.classList.toggle('open-mobile');
+        });
+    });
+    })();
+    </script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+window.addEventListener("scroll", function () {
+    let topNavHeight = document.querySelector(".temple-navbar").offsetHeight;
+    let secondNav = document.querySelector(".navbar-custom");
+
+    if (window.scrollY > topNavHeight) {
+        secondNav.classList.add("navbar-fixed");
+    } else {
+        secondNav.classList.remove("navbar-fixed");
+    }
+});
+</script>
+<script>
+document.querySelectorAll(".dropdown-submenu > a").forEach(function(el) {
+    el.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        let parent = this.parentElement;
+
+        // Close other submenus
+        document.querySelectorAll(".dropdown-submenu").forEach(function(item) {
+            if (item !== parent) {
+                item.classList.remove("open");
+            }
+        });
+
+        // Toggle current submenu
+        parent.classList.toggle("open");
+    });
+});
+
+</script>
+
+</body>
+</html>
